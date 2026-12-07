@@ -1,0 +1,12 @@
+{
+  "name": "gcpl-marico-ratio-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GCPL vs Marico ratio analysis: interactive dashboard with live prices and editable inputs",
+  "scripts": {
+    "data": "python3 scripts/build_data.py",
+    "test": "node tests/verify.mjs",
+    "dev": "npx --yes serve public -l 3000"
+  }
+}

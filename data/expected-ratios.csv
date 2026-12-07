@@ -1,0 +1,191 @@
+company,fy,category,ratio,value
+GCPL,FY26,Liquidity,Current ratio,1.9657
+GCPL,FY25,Liquidity,Current ratio,2.4015
+GCPL,FY24,Liquidity,Current ratio,2.2800
+GCPL,FY23,Liquidity,Current ratio,2.3732
+GCPL,FY22,Liquidity,Current ratio,2.0720
+Marico,FY26,Liquidity,Current ratio,1.5643
+Marico,FY25,Liquidity,Current ratio,2.4456
+Marico,FY24,Liquidity,Current ratio,1.9423
+Marico,FY23,Liquidity,Current ratio,1.9530
+Marico,FY22,Liquidity,Current ratio,1.9386
+GCPL,FY26,Liquidity,Quick ratio,0.7879
+GCPL,FY25,Liquidity,Quick ratio,0.7454
+GCPL,FY24,Liquidity,Quick ratio,0.7957
+GCPL,FY23,Liquidity,Quick ratio,0.6552
+GCPL,FY22,Liquidity,Quick ratio,0.6803
+Marico,FY26,Liquidity,Quick ratio,0.4560
+Marico,FY25,Liquidity,Quick ratio,0.7669
+Marico,FY24,Liquidity,Quick ratio,0.6293
+Marico,FY23,Liquidity,Quick ratio,0.6247
+Marico,FY22,Liquidity,Quick ratio,0.5133
+GCPL,FY26,Liquidity,Cash ratio,0.2735
+GCPL,FY25,Liquidity,Cash ratio,0.1491
+GCPL,FY24,Liquidity,Cash ratio,0.1654
+GCPL,FY23,Liquidity,Cash ratio,0.1462
+GCPL,FY22,Liquidity,Cash ratio,0.2736
+Marico,FY26,Liquidity,Cash ratio,0.1078
+Marico,FY25,Liquidity,Cash ratio,0.1546
+Marico,FY24,Liquidity,Cash ratio,0.1106
+Marico,FY23,Liquidity,Cash ratio,0.1058
+Marico,FY22,Liquidity,Cash ratio,0.1527
+GCPL,FY26,Solvency,Interest coverage,8.8118
+GCPL,FY25,Solvency,Interest coverage,8.6316
+GCPL,FY24,Solvency,Interest coverage,1.6689
+GCPL,FY23,Solvency,Interest coverage,13.1357
+GCPL,FY22,Solvency,Interest coverage,20.5648
+Marico,FY26,Solvency,Interest coverage,43.9623
+Marico,FY25,Solvency,Interest coverage,40.9245
+Marico,FY24,Solvency,Interest coverage,27.5342
+Marico,FY23,Solvency,Interest coverage,32.1250
+Marico,FY22,Solvency,Interest coverage,42.0513
+GCPL,FY26,Solvency,Debt to equity,0.6861
+GCPL,FY25,Solvency,Debt to equity,0.6388
+GCPL,FY24,Solvency,Debt to equity,0.4681
+GCPL,FY23,Solvency,Debt to equity,0.2686
+GCPL,FY22,Solvency,Debt to equity,0.3962
+Marico,FY26,Solvency,Debt to equity,1.2419
+Marico,FY25,Solvency,Debt to equity,0.9531
+Marico,FY24,Solvency,Debt to equity,0.7800
+Marico,FY23,Solvency,Debt to equity,0.7558
+Marico,FY22,Solvency,Debt to equity,0.6993
+GCPL,FY26,Solvency,Asset to equity multiplier,1.6861
+GCPL,FY25,Solvency,Asset to equity multiplier,1.6388
+GCPL,FY24,Solvency,Asset to equity multiplier,1.4681
+GCPL,FY23,Solvency,Asset to equity multiplier,1.2686
+GCPL,FY22,Solvency,Asset to equity multiplier,1.3962
+Marico,FY26,Solvency,Asset to equity multiplier,2.2419
+Marico,FY25,Solvency,Asset to equity multiplier,1.9531
+Marico,FY24,Solvency,Asset to equity multiplier,1.7800
+Marico,FY23,Solvency,Asset to equity multiplier,1.7558
+Marico,FY22,Solvency,Asset to equity multiplier,1.6993
+GCPL,FY26,Efficiency,Receivable turnover,8.4085
+GCPL,FY25,Efficiency,Receivable turnover,8.0700
+GCPL,FY24,Efficiency,Receivable turnover,9.3561
+GCPL,FY23,Efficiency,Receivable turnover,10.8284
+GCPL,FY22,Efficiency,Receivable turnover,11.0777
+Marico,FY26,Efficiency,Receivable turnover,10.5943
+Marico,FY25,Efficiency,Receivable turnover,8.6853
+Marico,FY24,Efficiency,Receivable turnover,9.1628
+Marico,FY23,Efficiency,Receivable turnover,9.7616
+Marico,FY22,Efficiency,Receivable turnover,14.7393
+GCPL,FY26,Efficiency,Days sales outstanding,43.4084
+GCPL,FY25,Efficiency,Days sales outstanding,45.2291
+GCPL,FY24,Efficiency,Days sales outstanding,39.0120
+GCPL,FY23,Efficiency,Days sales outstanding,33.7077
+GCPL,FY22,Efficiency,Days sales outstanding,32.9492
+Marico,FY26,Efficiency,Days sales outstanding,34.4524
+Marico,FY25,Efficiency,Days sales outstanding,42.0251
+Marico,FY24,Efficiency,Days sales outstanding,39.8351
+Marico,FY23,Efficiency,Days sales outstanding,37.3915
+Marico,FY22,Efficiency,Days sales outstanding,24.7638
+GCPL,FY26,Efficiency,Fixed asset turnover,8.2218
+GCPL,FY25,Efficiency,Fixed asset turnover,11.9441
+GCPL,FY24,Efficiency,Fixed asset turnover,11.2118
+GCPL,FY23,Efficiency,Fixed asset turnover,9.3811
+GCPL,FY22,Efficiency,Fixed asset turnover,9.6997
+Marico,FY26,Efficiency,Fixed asset turnover,16.6046
+Marico,FY25,Efficiency,Fixed asset turnover,15.5479
+Marico,FY24,Efficiency,Fixed asset turnover,13.9929
+Marico,FY23,Efficiency,Fixed asset turnover,15.6524
+Marico,FY22,Efficiency,Fixed asset turnover,16.0167
+GCPL,FY26,Efficiency,Total asset turnover,0.7239
+GCPL,FY25,Efficiency,Total asset turnover,0.7463
+GCPL,FY24,Efficiency,Total asset turnover,0.7767
+GCPL,FY23,Efficiency,Total asset turnover,0.7706
+GCPL,FY22,Efficiency,Total asset turnover,0.7665
+Marico,FY26,Efficiency,Total asset turnover,1.3712
+Marico,FY25,Efficiency,Total asset turnover,1.3249
+Marico,FY24,Efficiency,Total asset turnover,1.3199
+Marico,FY23,Efficiency,Total asset turnover,1.4264
+Marico,FY22,Efficiency,Total asset turnover,1.6609
+GCPL,FY26,Profitability,Gross profit margin,52.1212
+GCPL,FY25,Profitability,Gross profit margin,55.4773
+GCPL,FY24,Profitability,Gross profit margin,56.0023
+GCPL,FY23,Profitability,Gross profit margin,50.2922
+GCPL,FY22,Profitability,Gross profit margin,50.8735
+Marico,FY26,Profitability,Gross profit margin,45.2841
+Marico,FY25,Profitability,Gross profit margin,51.1912
+Marico,FY24,Profitability,Gross profit margin,51.5263
+Marico,FY23,Profitability,Gross profit margin,45.9931
+Marico,FY22,Profitability,Gross profit margin,43.4339
+GCPL,FY26,Profitability,EBIT margin,18.9181
+GCPL,FY25,Profitability,EBIT margin,20.5853
+GCPL,FY24,Profitability,EBIT margin,3.4431
+GCPL,FY23,Profitability,EBIT margin,17.1196
+GCPL,FY22,Profitability,EBIT margin,18.3194
+Marico,FY26,Profitability,EBIT margin,16.8657
+Marico,FY25,Profitability,EBIT margin,19.6485
+Marico,FY24,Profitability,EBIT margin,20.5207
+Marico,FY23,Profitability,EBIT margin,18.1570
+Marico,FY22,Profitability,EBIT margin,17.0656
+GCPL,FY26,Profitability,Net profit margin,12.0530
+GCPL,FY25,Profitability,Net profit margin,12.6175
+GCPL,FY24,Profitability,Net profit margin,-3.9022
+GCPL,FY23,Profitability,Net profit margin,12.6254
+GCPL,FY22,Profitability,Net profit margin,14.4215
+Marico,FY26,Profitability,Net profit margin,13.1234
+Marico,FY25,Profitability,Net profit margin,15.0195
+Marico,FY24,Profitability,Net profit margin,15.3344
+Marico,FY23,Profitability,Net profit margin,13.3428
+Marico,FY22,Profitability,Net profit margin,13.0593
+GCPL,FY26,Profitability,Return on equity,14.7117
+GCPL,FY25,Profitability,Return on equity,15.4308
+GCPL,FY24,Profitability,Return on equity,-4.4493
+GCPL,FY23,Profitability,Return on equity,12.3418
+GCPL,FY22,Profitability,Return on equity,15.4327
+Marico,FY26,Profitability,Return on equity,40.3427
+Marico,FY25,Profitability,Return on equity,38.8654
+Marico,FY24,Profitability,Return on equity,36.0278
+Marico,FY23,Profitability,Return on equity,33.4176
+Marico,FY22,Profitability,Return on equity,36.8576
+GCPL,FY26,Profitability,Return on capital employed,13.6955
+GCPL,FY25,Profitability,Return on capital employed,15.3621
+GCPL,FY24,Profitability,Return on capital employed,2.6741
+GCPL,FY23,Profitability,Return on capital employed,13.1922
+GCPL,FY22,Profitability,Return on capital employed,14.0412
+Marico,FY26,Profitability,Return on capital employed,23.1266
+Marico,FY25,Profitability,Return on capital employed,26.0322
+Marico,FY24,Profitability,Return on capital employed,27.0853
+Marico,FY23,Profitability,Return on capital employed,25.8998
+Marico,FY22,Profitability,Return on capital employed,28.3443
+GCPL,FY26,Profitability,Return on assets,8.7255
+GCPL,FY25,Profitability,Return on assets,9.4160
+GCPL,FY24,Profitability,Return on assets,-3.0307
+GCPL,FY23,Profitability,Return on assets,9.7290
+GCPL,FY22,Profitability,Return on assets,11.0536
+Marico,FY26,Profitability,Return on assets,17.9950
+Marico,FY25,Profitability,Return on assets,19.8992
+Marico,FY24,Profitability,Return on assets,20.2399
+Marico,FY23,Profitability,Return on assets,19.0325
+Marico,FY22,Profitability,Return on assets,21.6903
+GCPL,FY26,Valuation,Earnings per share,18.1926
+GCPL,FY25,Valuation,Earnings per share,18.1065
+GCPL,FY24,Valuation,Earnings per share,-5.4805
+GCPL,FY23,Valuation,Earnings per share,16.6467
+GCPL,FY22,Valuation,Earnings per share,17.4398
+Marico,FY26,Valuation,Earnings per share,13.9462
+Marico,FY25,Valuation,Earnings per share,12.8527
+Marico,FY24,Valuation,Earnings per share,11.6434
+Marico,FY23,Valuation,Earnings per share,10.2481
+Marico,FY22,Valuation,Earnings per share,9.7287
+GCPL,FY26,Valuation,Price to earnings,54.1318
+GCPL,FY25,Valuation,Price to earnings,64.0238
+GCPL,FY24,Valuation,Price to earnings,
+GCPL,FY23,Valuation,Price to earnings,58.1586
+GCPL,FY22,Valuation,Price to earnings,42.8504
+Marico,FY26,Valuation,Price to earnings,52.7708
+Marico,FY25,Valuation,Price to earnings,50.7014
+Marico,FY24,Valuation,Price to earnings,42.7023
+Marico,FY23,Valuation,Price to earnings,46.8186
+Marico,FY22,Valuation,Price to earnings,51.7747
+GCPL,FY26,Valuation,Price to sales,6.5245
+GCPL,FY25,Valuation,Price to sales,8.0782
+GCPL,FY24,Valuation,Price to sales,8.9129
+GCPL,FY23,Valuation,Price to sales,7.3428
+GCPL,FY22,Valuation,Price to sales,6.1797
+Marico,FY26,Valuation,Price to sales,6.9253
+Marico,FY25,Valuation,Price to sales,7.6151
+Marico,FY24,Valuation,Price to sales,6.5481
+Marico,FY23,Valuation,Price to sales,6.2469
+Marico,FY22,Valuation,Price to sales,6.7614

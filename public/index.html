@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GCPL vs Marico: Ratio Analysis Dashboard</title>
+<meta name="description" content="Interactive five-year ratio comparison of Godrej Consumer Products and Marico with live share prices and editable inputs.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="page">
+  <header id="top">
+    <p class="eyebrow">Financial ratio analysis · FY22 to FY26</p>
+    <h1>GCPL vs Marico: who runs the tighter, more profitable business?</h1>
+    <p class="lede" id="lede" aria-live="polite">Loading…</p>
+    <nav class="nav" aria-label="Sections">
+      <a href="#live">Live prices</a><a href="#snapshot">Snapshot</a><a href="#scoreboard">Scoreboard</a><a href="#dupont">ROE breakdown</a><a href="#families">Ratios</a><a href="#inputs">Inputs</a><a href="#method">Method</a><a href="verdict">Investment verdict</a>
+    </nav>
+  </header>
+
+  <section id="live" aria-labelledby="live-h">
+    <h2 id="live-h">Live share prices</h2>
+    <p class="sub" id="live-status">Connecting to the price feed…</p>
+    <div class="live-grid" id="live-grid"></div>
+  </section>
+
+  <form class="controls" id="controls" onsubmit="return false" aria-label="Dashboard controls">
+    <div class="field"><label for="from">From</label><select id="from"></select></div>
+    <div class="field"><label for="to">To</label><select id="to"></select></div>
+    <fieldset class="field cos"><legend>Companies in charts</legend>
+      <label class="chip"><input type="checkbox" id="co-GCPL" checked><i class="sw gcpl"></i>GCPL</label>
+      <label class="chip"><input type="checkbox" id="co-Marico" checked><i class="sw marico"></i>Marico</label>
+    </fieldset>
+    <div class="field"><label for="family">Family</label><select id="family"></select></div>
+    <div class="field grow"><label for="search">Find a ratio</label><input id="search" type="search" placeholder="e.g. margin, turnover"></div>
+    <div class="actions">
+      <button type="button" id="export">Download CSV</button>
+      <button type="button" id="reset" disabled>Reset inputs</button>
+    </div>
+  </form>
+
+  <section id="snapshot" aria-labelledby="snap-h">
+    <h2 id="snap-h">Snapshot</h2>
+    <p class="sub" id="snap-sub"></p>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section id="scoreboard" aria-labelledby="score-h">
+    <h2 id="score-h">Scoreboard</h2>
+    <p class="sub" id="score-sub"></p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Family</th><th>Ratio</th><th class="n">GCPL</th><th class="n">Marico</th><th>Better when</th><th>Leader</th></tr></thead>
+        <tbody id="score-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="dupont" aria-labelledby="dup-h">
+    <h2 id="dup-h">Where the ROE gap comes from</h2>
+    <p class="sub" id="dup-sub"></p>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th></th><th class="n">Net margin</th><th class="n">× Asset turnover</th><th class="n">× Equity multiplier</th><th class="n">= ROE</th></tr></thead>
+        <tbody id="dup-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div id="families"></div>
+
+  <section id="inputs" aria-labelledby="inp-h">
+    <h2 id="inp-h">Inputs: edit to run a what-if</h2>
+    <p class="sub">These are the raw figures from the Excel model (₹ crore; prices in ₹). Change any number and every ratio, chart and table above recalculates at once. Edits stay in your browser and never change the workbook.</p>
+    <div class="tabs" role="tablist" aria-label="Company">
+      <button role="tab" id="tab-GCPL" aria-selected="true" data-co="GCPL">GCPL</button>
+      <button role="tab" id="tab-Marico" aria-selected="false" data-co="Marico">Marico</button>
+    </div>
+    <div class="tablewrap"><table class="inputs" id="inputs-table"></table></div>
+    <p class="sub" id="inputs-note"></p>
+  </section>
+
+  <section id="method">
+    <details>
+      <summary>Method, definitions and limits</summary>
+      <h3>What this is</h3>
+      <ul>
+        <li>A five-year ratio comparison of two listed FMCG companies, built from their consolidated annual statements (years ending 31 March) in an Excel model.</li>
+        <li>The Excel model is in the repository. A script exports its raw inputs to JSON, and the browser recomputes all 19 ratios from those inputs. A test checks that the browser matches the workbook on all 190 company-year values.</li>
+      </ul>
+      <h3>How ratios are calculated</h3>
+      <ul>
+        <li>Year-end balances are used, not averages, so FY22 needs no FY21 data.</li>
+        <li>Total revenue (operating revenue plus other income) is the base for margins and turnover, and stands in for credit sales.</li>
+        <li>Debt to equity is total liabilities divided by total equity. Return on capital employed is EBIT divided by total equity plus total liabilities, which equals total assets.</li>
+        <li>Earnings per share is profit after tax divided by shares outstanding, with shares taken as share capital over a ₹1 face value.</li>
+      </ul>
+      <h3>Live prices</h3>
+      <ul>
+        <li>Prices come from Yahoo Finance's public chart feed for NSE (GODREJCP.NS, MARICO.NS) through a small serverless function. The feed is unofficial and can be delayed by about 15 minutes or fail.</li>
+        <li>Live P/E uses the latest price over FY26 earnings per share, a trailing figure. It is not comparable with the 31 March P/E in the valuation charts, which use that day's close.</li>
+        <li>When the feed is unreachable the page shows the 31 March FY26 closing prices instead and says so.</li>
+      </ul>
+      <h3>Known limits</h3>
+      <ul>
+        <li>GCPL's FY25 figures are as originally reported. The company later restated FY25 revenue and other expenses, with no change to EBIT, PBT or PAT.</li>
+        <li>Marico's share capital is rounded to whole crores, so its share count and per-share figures are approximate. Its EPS uses total profit including minority interest.</li>
+        <li>Closing prices were supplied by the group, using the last trading day on or before 31 March.</li>
+        <li>A student analysis, not investment advice.</li>
+      </ul>
+    </details>
+  </section>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
